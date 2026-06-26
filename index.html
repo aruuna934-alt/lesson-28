@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кибер-Квиз Оюн</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glow-bg"></div>
+    <div class="quiz-container">
+        <div id="start-box" class="card active">
+            <h1 class="neon-text">CYBER QUIZ</h1>
+            <p>Өз билимиңди санариптик дүйнөдө сынап көр!</p>
+            <button id="start-btn" class="cyber-btn">Оюнду Баштоо</button>
+        </div>
+
+        <div id="quiz-box" class="card">
+            <div class="quiz-header">
+                <span id="question-counter">Суроо: 1/5</span>
+                <div class="timer-bar"><div id="timer-progress"></div></div>
+            </div>
+            <h2 id="question-text" class="question">Суроо бул жерге чыгат...</h2>
+            <div id="answer-buttons" class="btn-grid">
+                </div>
+            <button id="next-btn" class="cyber-btn hide">Кийинки суроо</button>
+        </div>
+
+        <div id="result-box" class="card">
+            <h2 class="neon-text-green">Жыйынтык</h2>
+            <p id="score-text">Сиз 5тен 4 упай алдыңыз!</p>
+            <button id="restart-btn" class="cyber-btn">Кайрадан баштоо</button>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
